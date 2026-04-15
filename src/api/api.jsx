@@ -1,3 +1,3 @@
-const API_KEY = "3636b9fdc803eb17ac1ce0d576fd2a73";
+const API_KEY = import.meta.env.VITE_API_KEY
 
-export default API_KEY;
+export default API_KEY
